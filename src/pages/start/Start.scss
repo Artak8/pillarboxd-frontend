@@ -1,0 +1,29 @@
+.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; // Vertical centering
+    align-items: center;     // Horizontal centering
+    min-height: 100vh;
+    text-align: center;
+    gap: 1.5rem;
+
+    // Background image
+    background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url('../../assets/media/images/backgrounds/start/start.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#start-button {
+    padding: 1rem 2.5rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    
+    box-shadow:
+    0 0 5px rgba(255, 0, 0, 0.6),
+    0 0 15px rgba(255, 0, 0, 0.5),
+    0 0 30px rgba(255, 0, 0, 0.3);
+}

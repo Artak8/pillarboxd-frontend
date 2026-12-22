@@ -1,0 +1,24 @@
+.login {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; // Vertical centering
+    align-items: center;     // Horizontal centering
+    min-height: 100vh;
+    text-align: center;
+    gap: 1.5rem;
+
+    // Background image
+    background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url('../../assets/media/images/backgrounds/start/start.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

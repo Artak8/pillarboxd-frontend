@@ -1,0 +1,14 @@
+.hero-text {
+    text-align: center;
+
+    #header {
+        font-size: clamp(4rem, 7vw, 6rem); //Make the font size responsive
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+
+    #tagline {
+        font-size: clamp(1.25rem, 2vw, 1.5rem);
+        font-weight: 400;
+    }
+}

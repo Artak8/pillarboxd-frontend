@@ -1,14 +1,15 @@
 import { Pages } from "./Pages.jsx";
 import { Routes, Route, useLocation } from 'react-router';
 
-import './App.scss'
+import './theme/App.scss'
+import './theme/Theme.scss'
+import './theme/Font.scss'
+import './theme/palettes/Theater.scss'
 
 function App() {
-  //Check the client's system theme
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  // Set the theme attribute on the document root
   const root = document.documentElement;
-  //Set the theme attribute on the document root
-  root.setAttribute('theme', prefersDark ? 'dark' : 'light');
+  root.setAttribute('theme', 'theater');
 
   /*
     Find the current page and assign a CSS-friendly class name
@@ -19,16 +20,14 @@ function App() {
 
   //Construct the routes dynamically using the pages array
   return (
-    <>
-      <div id="page" className={`${pageClass}`}>
-          <Routes>
-            {Pages.map(page => (
-              <Route key={page.path} path={page.path} element={page.element} />
-            ))}
-          </Routes>
-      </div>
-    </>
-  )
+    <div id="page" className={`${pageClass}`}>
+      <Routes>
+        {Pages.map(page => (
+          <Route key={page.path} path={page.path} element={page.element} />
+        ))}
+      </Routes>
+    </div>
+  );
 }
 
-export default App
+export default App;

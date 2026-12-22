@@ -1,0 +1,28 @@
+input {
+    width: 200px;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    border: 2px solid var(--outline);
+
+    color: var(--on-surface-high);
+    background-color: var(--surface-default);
+
+    font-size: 1.2rem;
+    font-family: var(--font-ui);
+
+    transition: transform 0.1s ease-in;
+}
+
+input:focus {
+    outline: none;
+}
+
+input:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    border-color: transparent;
+}
+
+input:active {
+    transform: scale(0.98);
+}

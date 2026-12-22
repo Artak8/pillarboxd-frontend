@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="cinemaGray" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D9D9D9"/>
+      <stop offset="100%" stop-color="#777777"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="200" height="200" rx="42" fill="#242323"/>
+
+  <rect x="35" y="35" width="130" height="130"
+        rx="28" fill="#181818"
+        stroke="#403F3F" stroke-width="2"/>
+
+  <rect x="56" y="57" width="88" height="86"
+        rx="12" fill="url(#cinemaGray)"/>
+
+  <path d="M56 85 H144 M56 114 H144"
+        stroke="#242323" stroke-width="7"/>
+
+  <path d="M82 57 V143 M118 57 V143"
+        stroke="#242323" stroke-width="6"/>
+
+  <path d="M56 57 L82 57 L82 85 L56 85 Z"
+        fill="#EEEEEE"/>
+</svg>

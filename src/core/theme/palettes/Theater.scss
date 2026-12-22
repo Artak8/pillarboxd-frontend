@@ -1,0 +1,42 @@
+
+html[theme="theater"] {
+    /* Foundational Stuff */
+    --foundation-bg: rgb(17, 17, 19);
+
+    --surface-default: rgb(48, 48, 52);
+    --surface-alt: rgb(34, 34, 37);
+
+    --on-surface-high: rgb(245, 242, 242);
+    --on-surface-low: rgb(185, 180, 182);
+
+    /* Cinema Red Accent */
+    --accent: rgb(185, 39, 50);
+    --on-accent: rgb(255, 250, 250);
+
+    /* States */
+    --surface-hover: rgba(255, 255, 255, 0.10);
+    --surface-active: rgba(255, 255, 255, 0.16);
+    --surface-disabled: rgb(85, 82, 84);
+
+    --accent-muted: rgba(185, 39, 50, 0.45);
+    --accent-strong: rgb(220, 54, 66);
+
+    --outline: rgb(85, 80, 82);
+    --focus-ring: rgba(220, 54, 66, 0.6);
+
+    /* Effects */
+    --shadow-low: 0 1px 3px rgba(0, 0, 0, 0.45);
+    --shadow-medium: 0 4px 12px rgba(0, 0, 0, 0.55);
+    --shadow-high: 0 8px 24px rgba(0, 0, 0, 0.7);
+
+    --glow-accent: 0 0 10px rgba(220, 54, 66, 0.45);
+    --glow-focus: 0 0 6px rgba(240, 90, 98, 0.65);
+
+    /* Fonts */
+    --font-ui: "IBMPlexSans";
+    --font-accent: "IBMPlexMono";
+
+    /* Icons */
+    --icon-primary: rgb(245, 242, 242);
+    --icon-accent: rgb(220, 54, 66);
+}
