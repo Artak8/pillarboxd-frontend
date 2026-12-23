@@ -1,12 +1,12 @@
-
 button {
     text-decoration: none;
     display: inline-block;
     padding: 10px 15px;
     margin: 3px;
-    border-radius: 10px;
+    border-radius: var(--border-radius);
     border: 1px solid transparent;
     align-items: center;
+    box-shadow: none;
 
     font-family: var(--font-ui);
     font-size: 1rem;
@@ -30,6 +30,7 @@ button {
         outline: 3px solid var(--focus-ring);
         outline-offset: 3px;
         border-color: transparent;
+        box-shadow: none;
     }
 
     &:hover {
@@ -37,7 +38,7 @@ button {
     }
 
     &:active {
-        background-color: rgb(143, 32, 41);
+        background-color: var(--accent-muted);
         transform: scale(0.95);
     }
 }

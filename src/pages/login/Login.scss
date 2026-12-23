@@ -9,15 +9,15 @@
 
     // Background image
     background-image: 
-    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
-    url('../../assets/media/images/backgrounds/start/start.jpg');
+    var(--vignette),
+    url('@/assets/media/images/backgrounds/start/movies.jpg');
 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
-form {
+#login-form {
     display: flex;
     flex-direction: column;
     align-items: center;

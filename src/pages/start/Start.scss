@@ -9,8 +9,8 @@
 
     // Background image
     background-image: 
-    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
-    url('../../assets/media/images/backgrounds/start/start.jpg');
+    var(--vignette),
+    url('@/assets/media/images/backgrounds/start/movies.jpg');
 
     background-size: cover;
     background-position: center;
@@ -22,8 +22,13 @@
     font-size: 1.5rem;
     font-weight: 600;
     
-    box-shadow:
-    0 0 5px rgba(255, 0, 0, 0.6),
-    0 0 15px rgba(255, 0, 0, 0.5),
-    0 0 30px rgba(255, 0, 0, 0.3);
+    box-shadow: var(--glow-high-accent);
+
+    &:focus-visible {
+        box-shadow: none;
+    }
+
+    &:active {
+        box-shadow: var(--glow-high-focus);
+    }
 }

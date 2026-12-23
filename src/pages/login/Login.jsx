@@ -1,70 +1,37 @@
+import { useState } from 'react';
 
-import { useState } from "react";
-import axios from "axios";
+import { login } from '@/features/auth/authService';
 
-import Input from '../../components/input/Input';
-import Button from '../../components/button/Button';
+import Input from '@/components/ui/input';
+import Button from '@/components/ui/button';
 
 import './Login.scss';
 
-const BACKEND_URL = import.meta.env.VITE_BACKEND_URL;
-
-function getCsrfToken() {
-  const match = document.cookie.match(/(^|;\s*)XSRF-TOKEN=([^;]*)/);
-  return match ? decodeURIComponent(match[2]) : '';
-}
-
 function Login() {
-  const [username, setUsername] = useState('');
-  const [password, setPassword] = useState('');
-  const [result, setResult] = useState('');
+  // Store the user's credentials and the login result.
+  const [username, setUsername] = useState("");
+  const [password, setPassword] = useState("");
+  const [result, setResult] = useState("");
 
-  const login = async (username, password) => {
-    try {
-      await axios.get(`${BACKEND_URL}/ping`, {
-        withCredentials: true,
-      });
-
-      const formData = new URLSearchParams();
-      formData.append('username', username);
-      formData.append('password', password);
-
-      const response = await axios.post(
-        `${BACKEND_URL}/login`,
-        formData,
-        {
-          headers: {
-            'Content-Type': 'application/x-www-form-urlencoded',
-            'X-XSRF-TOKEN': getCsrfToken(),
-          },
-          withCredentials: true,
-        }
-      );
-
-      setResult(response.data);
-      console.log('Logged in! Session cookie stored.');
-
-    } catch (err) {
-      if (err.response) {
-        setResult(
-          typeof err.response.data === 'string'
-            ? err.response.data
-            : JSON.stringify(err.response.data)
-        );
-      } else {
-        setResult(err.message);
-      }
-    }
-  };
-
-  const handleSubmit = (e) => {
+  // Handle form submission and authenticate the user.
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    login(username, password);
+
+    try {
+      const response = await login(username, password);
+
+      setResult(response);
+      console.log("Logged in! Session cookie stored.");
+    } catch (err) {
+      // Display any errors returned by the login service.
+      setResult(err.message);
+    }
   };
 
   return (
     <>
-      <form onSubmit={handleSubmit}>
+      {/* Login form with controlled username and password inputs. */}
+      <form id="login-form" onSubmit={handleSubmit}>
         <Input
           id="username"
           name="username"
@@ -92,6 +59,7 @@ function Login() {
         </Button>
       </form>
 
+      {/* Display the login response or any error messages. */}
       <p id="result">{result}</p>
     </>
   );
