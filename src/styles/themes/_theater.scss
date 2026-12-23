@@ -1,0 +1,85 @@
+/* 
+  Theater Theme
+*/
+
+//Fonts
+@font-face {
+    font-family: 'IBM Plex Sans';
+    src: url('@/assets/fonts/IBMPlex-Sans.woff2') format('woff2');
+    font-style: normal;
+    font-weight: 100 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IBM Plex Mono';
+    src: url('@/assets/fonts/IBMPlex-Mono.woff2') format('woff2');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+//Theme Tokens
+:root[data-theme="theater"] {
+    // Foundation
+    color-scheme: dark;
+    --foundation-bg: rgb(17, 17, 19);
+
+    // Surfaces
+    --surface-default: rgb(48, 48, 52);
+    --surface-alt: rgb(34, 34, 37);
+    --surface-hover: rgba(255, 255, 255, 0.10);
+    --surface-active: rgba(255, 255, 255, 0.16);
+    --surface-disabled: rgb(85, 82, 84);
+
+    // Text
+    --on-surface-high: rgb(245, 242, 242);
+    --on-surface-low: rgb(185, 180, 182);
+
+    // Accent
+    --accent: rgb(185, 39, 50);
+    --on-accent: rgb(255, 250, 250);
+    --accent-muted: rgba(185, 39, 50, 0.45);
+    --accent-strong: rgb(220, 54, 66);
+
+    // Borders & Focus
+    --outline: rgb(85, 80, 82);
+    --focus-ring: rgba(220, 54, 66, 0.6);
+
+    // Shadows
+    --shadow-low: 0 1px 3px rgba(0, 0, 0, 0.45);
+    --shadow-medium: 0 4px 12px rgba(0, 0, 0, 0.55);
+    --shadow-high: 0 8px 24px rgba(0, 0, 0, 0.7);
+
+    // Glows
+    --glow-low-accent: 0 0 18px rgba(220, 54, 66, 0.75);
+    --glow-low-focus: 0 0 12px rgba(240, 90, 98, 0.9);
+
+    --glow-high-accent:
+        0 0 8px rgba(220, 54, 66, 0.8),
+        0 0 20px rgba(220, 54, 66, 0.6),
+        0 0 35px rgba(220, 54, 66, 0.35);
+
+    --glow-high-focus:
+        0 0 8px rgba(240, 90, 98, 0.95),
+        0 0 18px rgba(240, 90, 98, 0.75),
+        0 0 30px rgba(240, 90, 98, 0.45);
+
+    // Effects
+    --vignette: linear-gradient(
+        rgba(0, 0, 0, 0.7),
+        rgba(0, 0, 0, 0.7)
+    );
+
+    // Layout
+    --border-radius: 10px;
+
+    // Typography
+    --font-ui: 'IBM Plex Sans', sans-serif;
+    --font-accent: 'IBM Plex Mono', monospace;
+
+    // Icons
+    --icon-primary: rgb(245, 242, 242);
+    --icon-accent: rgb(220, 54, 66);
+}
+

@@ -1,4 +1,3 @@
-
 import react, { reactCompilerPreset } from '@vitejs/plugin-react'
 import babel from '@rolldown/plugin-babel'
 import Sitemap from 'vite-plugin-sitemap'
@@ -7,7 +6,7 @@ import { fileURLToPath, URL } from 'node:url'
 import fs from 'node:fs'
 
 // Read the routes file to extract paths for the sitemap.
-const pagesCode = fs.readFileSync('./src/routes/Pages.jsx', 'utf-8')
+const pagesCode = fs.readFileSync('./src/app/pages.jsx', 'utf-8')
 
 // Extract static routes, excluding disabled, dynamic, and wildcard routes.
 const dynamicRoutes = [...pagesCode.matchAll(/\{[^}]*path:\s*['"`]([^'"`]+)['"`][^}]*\}/g)]

@@ -1,0 +1,22 @@
+// Theme Defaults
+:root {
+    color-scheme: light;
+
+    --foundation-bg: rgb(245, 242, 242);
+    --on-surface-high: rgb(17, 17, 19);
+    --font-ui: sans-serif;
+}
+
+// Theme Base
+body {
+    background-color: var(--foundation-bg);
+    color: var(--on-surface-high);
+    font-family: var(--font-ui);
+}
+
+// Icon Defaults
+.icon {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}

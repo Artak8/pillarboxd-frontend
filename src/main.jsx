@@ -1,7 +1,10 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from "react-router";
-import App from '@/App.jsx'
+import App from '@/app/App.jsx'
+
+//Apply themes and global styles
+import '@/styles/main.scss'
 
 //Display the app component through the router
 createRoot(document.getElementById('root')).render(

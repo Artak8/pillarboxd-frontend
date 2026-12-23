@@ -1,0 +1,8 @@
+// 1. Global theme styles
+@use './theme';
+
+// 2. Global layout
+@use './layout';
+
+// 3. Theme configuration
+@use './themes/theater';
