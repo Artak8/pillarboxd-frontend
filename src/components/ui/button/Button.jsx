@@ -5,13 +5,13 @@ import './Button.scss';
 const Button = forwardRef(({ children, onClick, className = '', id, href, newTab = false, disabled = false, type = 'button' }, ref) => {
     const navigate = useNavigate();
 
-    //Handle button clicks
+    // Handle button clicks
     const handleClick = (e) => {
         if (disabled) return;
         if (onClick) onClick(e);
         if (e.defaultPrevented) return;
 
-        //Handle different kinds of protocols
+        // Handle different kinds of protocols
         if (href) {
             if (/^(https?:|mailto:|tel:)/.test(href)) {
                 if (newTab) {
@@ -20,14 +20,14 @@ const Button = forwardRef(({ children, onClick, className = '', id, href, newTab
                     window.location.href = href;
                 }
             }
-            //Navigate to in-app pages
+            // Navigate to in-app pages
             else {
                 navigate(href.startsWith('/') ? href : `/${href}`);
             }
         }
     };
 
-    //Construct the button
+    // Render the button
     return (
         <button id={id} ref={ref} type={type} className={`btn ${className}`} onClick={handleClick} disabled={disabled}>
             {children}

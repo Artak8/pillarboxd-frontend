@@ -24,7 +24,7 @@ const Input = forwardRef(({
     pattern
 }, ref) => {
 
-    // Construct the input
+    // Render the input
     return (
         <input
             id={id}

@@ -19,9 +19,7 @@ function Login() {
 
     try {
       const response = await login(username, password);
-
       setResult(response);
-      console.log("Logged in! Session cookie stored.");
     } catch (err) {
       // Display any errors returned by the login service.
       setResult(err.message);

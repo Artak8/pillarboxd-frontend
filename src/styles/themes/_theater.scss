@@ -2,7 +2,7 @@
   Theater Theme
 */
 
-//Fonts
+// Fonts
 @font-face {
     font-family: 'IBM Plex Sans';
     src: url('@/assets/fonts/IBMPlex-Sans.woff2') format('woff2');
@@ -19,7 +19,7 @@
     font-display: swap;
 }
 
-//Theme Tokens
+// Theme Tokens
 :root[data-theme="theater"] {
     // Foundation
     color-scheme: dark;

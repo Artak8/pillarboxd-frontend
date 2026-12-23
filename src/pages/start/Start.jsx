@@ -4,7 +4,7 @@ import HeroText from '@/components/ui/hero-text';
 import './Start.scss';
 
 function Start() {
-    //Create the start page
+    // Create the start page
     return (
         <>
             <HeroText header="Pillarboxd" tagline="A platform for film lovers, made by film lovers." />

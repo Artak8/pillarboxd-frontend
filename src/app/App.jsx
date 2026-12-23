@@ -15,7 +15,7 @@ function App() {
   // Generate a CSS-friendly page class
   const pageClass = location.pathname === '/' ? 'start' : location.pathname.split('/').filter(Boolean).join('-');
 
-  //Render the page, apply a noindex tag if excluded from our sitemap
+  // Render the page, apply a noindex tag if excluded from our sitemap
   return (
     <div id="page" className={`${pageClass}`}>
       <Routes>
