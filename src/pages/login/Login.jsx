@@ -70,7 +70,7 @@ function Login() {
           name="username"
           type="text"
           autoComplete="username"
-          placeholder="Enter your username"
+          placeholder="Enter your email"
           value={username}
           onChange={(e) => setUsername(e.target.value)}
           required

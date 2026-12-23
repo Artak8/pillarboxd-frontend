@@ -16,7 +16,7 @@ function App() {
     This lets pages style them if necessary
   */ 
   const location = useLocation();
-  const pageClass = location.pathname === '/' ? 'home' : location.pathname.replace(/^\/|\/$/g, '');
+  const pageClass = location.pathname === '/' ? 'start' : location.pathname.replace(/^\/|\/$/g, '');
 
   //Construct the routes dynamically using the pages array
   return (
