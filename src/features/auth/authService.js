@@ -11,7 +11,7 @@ function getCsrfToken() {
 export async function login(username, password) {
   try {
     // Initialize the session and obtain the CSRF cookie.
-    await axios.get(`${BACKEND_URL}/ping`, {
+    await axios.get(`${BACKEND_URL}`, {
       withCredentials: true,
     });
 

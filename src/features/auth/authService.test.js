@@ -37,7 +37,7 @@ describe('login', () => {
     await login('guest', 'password')
 
     expect(axios.get).toHaveBeenCalledWith(
-      `${BACKEND_URL}/ping`,
+      `${BACKEND_URL}`,
       {
         withCredentials: true,
       }
