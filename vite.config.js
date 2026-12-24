@@ -73,6 +73,12 @@ export default defineConfig(({ command }) => ({
         'src/test/**', // Exclude test setup files
         'src/main.jsx', // Exclude entry point
       ],
-    },
+      thresholds: { //Enforce 60% coverage
+        lines: 60,
+        functions: 60,
+        branches: 60,
+        statements: 60,
+      }
+    }
   }
 }))
