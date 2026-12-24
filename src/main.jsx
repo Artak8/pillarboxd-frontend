@@ -3,10 +3,10 @@ import { createRoot } from 'react-dom/client'
 
 import { BrowserRouter } from "react-router";
 
-import App from '@/app/App.jsx'
+import App from './app/App.jsx'
 
 // Apply themes and global styles
-import '@/styles/main.scss'
+import './styles/main.scss'
 
 /*
   Display the app component through the router
